@@ -1,0 +1,10 @@
+﻿services:
+  - type: web
+    name: ai-tools-hub
+    runtime: node
+    repo: https://github.com/mc6566330-tech/zhuanqian
+    branch: master
+    buildCommand: npm install
+    startCommand: npm start
+    plan: free
+    region: singapore
