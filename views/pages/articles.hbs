@@ -1,0 +1,25 @@
+﻿{{! 文章列表页 }}
+<div class="page-header">
+  <div class="container">
+    <h1>AI工具文章</h1>
+    <p>最新AI资讯、评测和教程</p>
+  </div>
+</div>
+
+<div class="container page-layout">
+  <main class="main-content">
+    <div class="article-list full">
+      {{#each articles}}
+      <article class="article-card featured">
+        <h2><a href="/articles/{{slug}}">{{title}}</a></h2>
+        <p class="excerpt">{{excerpt}}</p>
+        <a href="/articles/{{slug}}" class="read-more">阅读全文 →</a>
+      </article>
+      {{/each}}
+    </div>
+  </main>
+  <aside class="sidebar">
+    <h3>热门分类</h3>
+    {{{ads.sidebar}}}
+  </aside>
+</div>

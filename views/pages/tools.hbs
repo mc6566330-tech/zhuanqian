@@ -1,0 +1,37 @@
+﻿{{! 工具列表页 }}
+<div class="page-header">
+  <div class="container">
+    <h1>AI工具大全</h1>
+    <p>收录 {{tools.length}} 款精选AI工具</p>
+  </div>
+</div>
+
+<div class="container page-layout">
+  <aside class="sidebar">
+    <h3>分类筛选</h3>
+    <ul class="filter-list">
+      <li><a href="/tools" class="{{#unless currentCategory}}active{{/unless}}">全部</a></li>
+      {{#each categories}}
+      <li><a href="/tools?category={{this}}" class="{{#if (eq this ../currentCategory)}}active{{/if}}">{{this}}</a></li>
+      {{/each}}
+    </ul>
+    {{{ads.sidebar}}}
+  </aside>
+
+  <main class="main-content">
+    <div class="tool-grid">
+      {{#each tools}}
+      <div class="tool-card">
+        <div class="tool-score">{{score}}</div>
+        <h3><a href="/tools/{{name}}">{{name}}</a></h3>
+        <p>{{desc}}</p>
+        <div class="tool-tags">
+          {{#each tags}}<span class="tag">{{this}}</span>{{/each}}
+        </div>
+        <a href="{{url}}" target="_blank" rel="nofollow" class="btn">访问官网 →</a>
+      </div>
+      {{/each}}
+    </div>
+    {{#unless tools.length}}<p class="no-data">暂无工具</p>{{/unless}}
+  </main>
+</div>

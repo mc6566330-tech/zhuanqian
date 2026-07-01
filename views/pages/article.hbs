@@ -1,0 +1,22 @@
+﻿{{! 文章详情页 }}
+<div class="page-header">
+  <div class="container">
+    <h1>{{article.title}}</h1>
+  </div>
+</div>
+
+<div class="container page-layout">
+  <main class="main-content article-content">
+    <p class="article-excerpt">{{article.excerpt}}</p>
+    <div class="article-body">
+      <p>{{article.content}}</p>
+      <p>更多AI工具和资源，请访问 <a href="/">AI工具导航</a>。</p>
+    </div>
+    {{{ads.inContent}}}
+    <div class="ad-container">{{{ads.banner}}}</div>
+  </main>
+  <aside class="sidebar">
+    <h3>推荐工具</h3>
+    {{{ads.sidebar}}}
+  </aside>
+</div>

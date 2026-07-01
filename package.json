@@ -1,0 +1,25 @@
+{
+  "name": "zhuanqian",
+  "version": "1.0.0",
+  "description": "AI工具导航站 - 精选优质AI工具",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "AI",
+    "工具",
+    "导航"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-handlebars": "^9.0.1",
+    "cron": "^4.4.0",
+    "compression": "^1.8.1",
+    "morgan": "^1.11.0"
+  }
+}

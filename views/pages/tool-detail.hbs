@@ -1,0 +1,53 @@
+﻿{{! 工具详情页 }}
+<div class="page-header">
+  <div class="container">
+    <h1>{{tool.name}}</h1>
+    <p>{{tool.category}} · 评分 {{tool.score}}</p>
+  </div>
+</div>
+
+<div class="container page-layout">
+  <main class="main-content">
+    <div class="tool-detail-card">
+      <div class="tool-detail-header">
+        <div class="tool-big-score">{{tool.score}}</div>
+        <div>
+          <p class="tool-detail-desc">{{tool.desc}}</p>
+          <div class="tool-tags">
+            {{#each tool.tags}}<span class="tag">{{this}}</span>{{/each}}
+          </div>
+          <a href="{{tool.url}}" target="_blank" rel="nofollow sponsored" class="btn btn-primary">🌐 访问官方网站</a>
+        </div>
+      </div>
+      {{{ads.inContent}}}
+    </div>
+
+    <div class="ad-container">{{{ads.banner}}}</div>
+
+    {{#if related.length}}
+    <section class="section">
+      <h2>相关工具推荐</h2>
+      <div class="tool-grid">
+        {{#each related}}
+        <div class="tool-card">
+          <div class="tool-score">{{score}}</div>
+          <h3><a href="/tools/{{name}}">{{name}}</a></h3>
+          <p>{{desc}}</p>
+          <a href="{{url}}" target="_blank" rel="nofollow" class="btn">访问官网 →</a>
+        </div>
+        {{/each}}
+      </div>
+    </section>
+    {{/if}}
+  </main>
+
+  <aside class="sidebar">
+    <h3>工具信息</h3>
+    <ul class="info-list">
+      <li><strong>分类：</strong>{{tool.category}}</li>
+      <li><strong>评分：</strong>{{tool.score}} / 10</li>
+      <li><strong>标签：</strong>{{#each tool.tags}}{{this}} {{/each}}</li>
+    </ul>
+    {{{ads.sidebar}}}
+  </aside>
+</div>
